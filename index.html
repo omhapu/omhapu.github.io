@@ -1,116 +1,126 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Code. | Harrshavardhanan</title>
-    <!-- Modern, sleek typography -->
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harrshavardhanan</title>
+<meta name="description" content="CS student. Code, 3D, games. Designer, game developer and photographer.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23101f19' stroke='%23174d37' stroke-width='2'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='system-ui,sans-serif' font-size='18' font-weight='700' fill='%23e9e5db'%3EH%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="stylesheet" href="style.css">
 </head>
+<body class="home">
 
-<body>
+<div class="bar">
+  <a class="brand" href="#top" aria-label="Harrshavardhanan — top">Harrshavardhanan</a>
+  <nav aria-label="Sections"><a href="#profile">Profile</a><a href="#roles">Roles</a><a href="#work">Work</a><a href="#skills">Skills</a></nav>
+</div>
 
-    <div class="glow-point"></div>
-    <nav class="glass-nav">
-        <div class="logo">A5.</div>
-        <ul class="nav-links">
-            <li><a href="#explore">Explore</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#socials">Socials</a></li>
-        </ul>
+<main>
+  <section class="hero" id="top">
+    <div class="hero-top">
+      <div class="hero-meta">
+        <a class="brand" href="#top" aria-label="Harrshavardhanan — home">Harrshavardhanan</a>
+        <span class="availability"><span class="status-dot" aria-hidden="true"></span>Open to collabs</span>
+      </div>
+      <div class="hint label">scroll <span class="arr" aria-hidden="true">&darr;</span></div>
+    </div>
+
+    <div class="hero-center">
+      <div class="hero-eyebrow label">Portfolio</div>
+      <h1 class="big scatter" id="name" aria-label="Harrshavardhanan">
+        <span class="row" aria-hidden="true">Harrsha</span>
+        <span class="row" aria-hidden="true">vardhanan</span>
+      </h1>
+    </div>
+
+    <div class="foot">
+      <p>CS student. Code, 3D, games.<span>Learning how systems break so they can be built better.</span></p>
+      <nav class="pages" aria-label="Sections">
+        <a href="#profile"><span class="idx"><span>01</span><span class="go" aria-hidden="true">&darr;</span></span><span>Profile</span></a>
+        <a href="#roles"><span class="idx"><span>02</span><span class="go" aria-hidden="true">&darr;</span></span><span>Roles</span></a>
+        <a href="#work"><span class="idx"><span>03</span><span class="go" aria-hidden="true">&darr;</span></span><span>Work</span></a>
+        <a href="#skills"><span class="idx"><span>04</span><span class="go" aria-hidden="true">&darr;</span></span><span>Skills</span></a>
+      </nav>
+    </div>
+  </section>
+
+  <section class="blk" id="profile">
+    <div class="bh">
+      <div class="bh-left"><span class="label">01</span><h2 class="sh scatter">Profile</h2></div>
+    </div>
+    <div class="bc">
+      <p class="lead">Computer science student who designs, builds games and takes photographs. I like clean things: tidy layouts, fast code and frames with nothing extra in them.</p>
+      <div class="list">
+        <a class="mini" href="profile.html"><div class="n">01</div><h3 class="scatter">Study</h3><p>B.E. Computer Science Engineering</p><span class="row-arrow" aria-hidden="true">&#8599;</span></a>
+        <a class="mini" href="profile.html"><div class="n">02</div><h3 class="scatter">Setup</h3><p>Arch-based Linux with custom dotfiles</p><span class="row-arrow" aria-hidden="true">&#8599;</span></a>
+        <a class="mini" href="profile.html"><div class="n">03</div><h3 class="scatter">Status</h3><p><span class="status-dot" aria-hidden="true"></span>Learning every day. Open to collaborations.</p><span class="row-arrow" aria-hidden="true">&#8599;</span></a>
+      </div>
+      <a class="more" href="profile.html" data-peek="profile">full profile <span class="arr" aria-hidden="true">&#8599;</span></a>
+    </div>
+  </section>
+
+  <section class="blk" id="roles">
+    <div class="bh">
+      <div class="bh-left"><span class="label">02</span><h2 class="sh scatter">Roles</h2></div>
+    </div>
+    <div class="bc">
+      <div class="list">
+        <a class="mini" href="roles.html"><div class="n">01</div><h3 class="scatter">designer</h3><p>Interfaces, game UI and branding.</p><span class="row-arrow" aria-hidden="true">&#8599;</span></a>
+        <a class="mini" href="roles.html"><div class="n">02</div><h3 class="scatter">game developer</h3><p>Minecraft GUI packs, bots and code.</p><span class="row-arrow" aria-hidden="true">&#8599;</span></a>
+        <a class="mini" href="roles.html"><div class="n">03</div><h3 class="scatter">photographer</h3><p>Cars, details and quiet moments.</p><span class="row-arrow" aria-hidden="true">&#8599;</span></a>
+      </div>
+      <a class="more" href="roles.html" data-peek="roles">all roles <span class="arr" aria-hidden="true">&#8599;</span></a>
+    </div>
+  </section>
+
+  <section class="blk" id="work">
+    <div class="bh">
+      <div class="bh-left"><span class="label">03</span><h2 class="sh scatter">Work</h2></div>
+    </div>
+    <div class="bc">
+      <div class="list">
+        <div class="item"><span class="y">2026</span><span class="t">Mocha GUI</span><span class="d">Dark green Minecraft GUI resource pack</span><span class="r">Designer, game dev</span></div>
+        <div class="item"><span class="y">2026</span><span class="t">Core Dump</span><span class="d">Discord community for code and tech</span><span class="r">Designer</span></div>
+        <div class="item"><span class="y">2026</span><span class="t">Volcano mascot</span><span class="d">Cartoon mascot and emotes for a YouTube channel</span><span class="r">Designer</span></div>
+        <div class="item"><span class="y">2026</span><span class="t">Discord Bot</span><span class="d">Local Python bot with an Ollama AI backend</span><span class="r">Code</span></div>
+      </div>
+      <a class="more" href="work.html" data-peek="work">all work <span class="arr" aria-hidden="true">&#8599;</span></a>
+    </div>
+  </section>
+
+  <section class="blk" id="skills">
+    <div class="bh">
+      <div class="bh-left"><span class="label">04</span><h2 class="sh scatter">Skills</h2><span class="wip-tag">[In progress]</span></div>
+    </div>
+    <div class="bc">
+      <div class="list">
+        <div class="item"><span class="y idx">01</span><span class="t">Code</span><span class="d">Python, C, C++, Java, SQL, HTML, CSS, React</span><span class="r">Languages &amp; web</span></div>
+        <div class="item"><span class="y idx">02</span><span class="t">Design</span><span class="d">Canva, Blender, interior design, logos and mascots</span><span class="r">Visuals &amp; 3D</span></div>
+        <div class="item"><span class="y idx">03</span><span class="t">Game</span><span class="d">Minecraft packs, GUI design, Discord bots</span><span class="r">Tooling</span></div>
+        <div class="item"><span class="y idx">04</span><span class="t">Photo</span><span class="d">Composition, automotive, product</span><span class="r">Frames</span></div>
+        <div class="item"><span class="y idx">05</span><span class="t">System</span><span class="d">Linux, dotfiles, Ollama</span><span class="r">Setup</span></div>
+      </div>
+      <a class="more" href="skills.html" data-peek="skills">all skills <span class="arr" aria-hidden="true">&#8599;</span></a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-top">
+    <div class="footer-cta">Have an idea?<span> Let&rsquo;s build it clean.</span></div>
+    <nav class="contact" aria-label="Contact">
+      <a href="mailto:rharrshavardhanan@yahoo.com?subject=Portfolio%20Inquiry">mail &#8599;</a>
+      <button class="copy-mail" type="button" data-email="rharrshavardhanan@yahoo.com">copy email</button>
+      <a href="https://github.com/omhapu" target="_blank" rel="noopener">github &#8599;</a>
+      <a href="https://x.com/omhapu" target="_blank" rel="noopener">x &#8599;</a>
+      <a href="https://www.instagram.com/hapu3012/" target="_blank" rel="noopener">instagram &#8599;</a>
     </nav>
 
-    <header class="hero">
-        <div class="hero-content fade-in">
-            <h1>Harrshavardhanan<br>& <span class="gradient-text">Code.</span></h1>
-       <p>
-    Computer Science student exploring
-    <span class="highlight">code</span>,
-    <span class="highlight">3D</span>,
-    and
-    <span class="highlight">game mechanics</span>.
-    Still building confidence across the stack
-    (<span class="highlight">HTML</span>,
-    <span class="highlight">CSS</span>,
-    <span class="highlight">C++</span>,
-    <span class="highlight">React</span>,
-    <span class="highlight">Python</span>,
-    whatever's next).
-    Nothing here is "mastered", it's all in progress.
-</p>
-
-<p>
-    Spends about as much time tuning a
-    <span class="highlight">window manager</span>
-    as writing application code.
-    Currently pulled toward
-    <span class="highlight">cybersecurity</span>,
-    learning how systems break so they can be built more carefully.
-</p>
-
-<p>
-    Also picking up a design track with
-    <span class="highlight">Canva</span>,
-    <span class="highlight">Blender</span>,
-    and
-    <span class="highlight">interior design</span>.
-    Slow progress, every direction.
-</p>
-
-<p>
-    <span class="highlight">Always learning.</span>
-    <span class="highlight">Always building.</span>
-</p> 
-            <a href="#explore" class="btn primary-btn">Explore</a>
-        </div>
-    </header>
-
-    <footer class="site-footer">
-        <div class="footer-container">
-
-            <div class="footer-left">
-                <h2>Vardhanan</h2>
-                <p>
-                    Computer Science student exploring code, 3D, and game mechanics.
-                    Always learning. Always building..
-                </p>
-                    <a
-    href="mailto:rharrshavardhanan@yahoo.com?subject=Portfolio%20Inquiry&body=Hi%20Harsh,%0A%0AI%20found%20your%20portfolio%20and%20would%20like%20to%20connect.%0A%0AName:%20%0AProject:%20%0AMessage:%20"
-    class="footer-btn"
->
-    Synergy →
-</a>
-            </div>
-
-            <div class="footer-links">
-
-                <div>
-                    <h4>Socials</h4>
-                    <a href="https://www.instagram.com/hapu3012/" target="_blank"
-                        rel="noopener noreferrer">Instagram</a>
-                    <a href="https://github.com/omhapu" target="_blank" rel="noopener noreferrer">GitHub</a>
-                    <a href="https://x.com/omhapu" target="_blank" rel="noopener noreferrer">Twitter</a>
-                </div>
-
-                <div>
-                    <h4>Projects</h4>
-                    <p>Coding Logs</p>
-                    <p>Project builds & contribution</p>
-                    <p>Designs</p>
-                </div>
-
-            </div>
-
-        </div>
-        <div class="footer-bottom">
-            <p>All rights reserved.</p>
-            <p>Built with ☕ &amp; curiosity.</p>
-        </div>
-    </footer>
-
-    <script src=" script.js"></script>
+</footer>
+<script src="script.js"></script>
 </body>
-
 </html>
